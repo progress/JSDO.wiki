@@ -1,11 +1,13 @@
 # Stater Template FAQ
 ###
 * [How do I add authentication?](https://github.com/progress/JSDO/wiki/Starter-Template-FAQ#How-do-I-add-authentication?)
+* [Test](https://github.com/progress/JSDO/wiki/Starter-Template-FAQ#Test)
 
 ## How do I add authentication? 
 
-Basic and form authentication are currently supported. Demo services are provided and available for public use.
-open file jsdo.settings.ts:
+Basic and form authentication are currently supported. Demo services are provided and available for public use.  
+
+Open file jsdo.settings.ts:
 ```
 yourapp
 └───app 
@@ -34,3 +36,5 @@ Form:
     static catalogURI = "https://oemobiledemo.progress.com/OEMobileDemoServicesForm/static/SportsService.json";
     static authenticationModel = "Form";
 ```
+
+## Test
