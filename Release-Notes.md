@@ -7,4 +7,4 @@
 * [JSDO 4.3.1](https://github.com/progress/JSDO/releases/tag/4.3.1)
 * [JSDO 4.4](https://github.com/progress/JSDO/releases/tag/4.4)
 * [JSDO 4.4.1](https://github.com/progress/JSDO/releases/tag/4.4.1)
-* [JSDO 5.0 (Preview Release)](https://github.com/progress/JSDO/wiki/Preview-Release-Notes.md)
+* [JSDO 5.0 (Preview Release)](https://github.com/progress/JSDO/wiki/Preview-Release-Notes)
