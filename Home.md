@@ -28,3 +28,5 @@ The preview release includes the following npm packages:
 ### Additional topics:
 * [Getting Started](https://github.com/progress/JSDO/wiki/Getting-Started-(NativeScript))
 
+## JSDO Documentation
+* [Progress Data Objects](https://documentation.progress.com/output/pdo/index.html)
