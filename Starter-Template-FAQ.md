@@ -1,0 +1,2 @@
+# Stater Template FAQ
+###
