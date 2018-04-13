@@ -1,7 +1,7 @@
 # Stater Template FAQ
 ###
-* [How do I add authentication?](https://github.com/progress/JSDO/wiki/Starter-Template-FAQ#How-do-I-add-authentication?)
-* [Test](https://github.com/progress/JSDO/wiki/Starter-Template-FAQ#Test)
+* [How do I add authentication?](https://github.com/progress/JSDO/wiki/Starter-Template-FAQ#how-do-I-add-authentication?)
+* [Test](https://github.com/progress/JSDO/wiki/Starter-Template-FAQ#test)
 
 ## How do I add authentication? 
 
