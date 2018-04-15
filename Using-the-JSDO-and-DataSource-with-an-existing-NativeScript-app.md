@@ -1,5 +1,3 @@
-# Using the JSDO and DataSource components with an existing NativeScript app
-
 The following steps assume that you have an existing NativeScript app.  
 
 * If you do not have an existing app, you can create a new one using the blank template:  
