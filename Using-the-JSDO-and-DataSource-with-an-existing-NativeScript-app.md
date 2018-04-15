@@ -15,13 +15,6 @@ The following steps assume that you have an existing NativeScript app.
 
 ### Sample code for home.component.ts
 ~~~
-import { progress } from "@progress/jsdo-core";
-import { DataSource, DataSourceOptions } from "@progress/jsdo-nativescript";
-~~~
-
-
-
-~~~
 import { Component, OnInit } from "@angular/core";
 import { progress } from "@progress/jsdo-core";
 import { DataSource, DataSourceOptions } from "@progress/jsdo-nativescript";
