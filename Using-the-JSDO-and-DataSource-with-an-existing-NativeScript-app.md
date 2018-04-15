@@ -35,8 +35,10 @@ export class HomeComponent implements OnInit {
     items: Array<object> = [];
 
     constructor() {
-        this.readCustomers((data) => {
-            this.items = data;
+        this.createSession(() => {
+            this.readCustomers((data) => {
+                this.items = data;
+            });
         });
     }
 
@@ -44,7 +46,7 @@ export class HomeComponent implements OnInit {
         // Empty
     }
 
-    readCustomers(callback) {
+    createSession(callback) {
         const serviceURI = "https://oemobiledemo.progress.com/OEMobileDemoServices";
 
         progress.data.getSession({
@@ -52,19 +54,23 @@ export class HomeComponent implements OnInit {
             catalogURI: serviceURI + "/static/SportsService.json",
             authenticationModel: "anonymous"
         }).then((object) => {
-            const dataSource = new DataSource({
-                jsdo: new progress.data.JSDO({ name: "Customer" })
-            });
-
-            return dataSource.read({
-                filter: "CustNum < 11"
-            }).subscribe((data) => {
-                callback(data);
-            }, () => {
-                console.log("Error reading records.");
-            });
+            callback(object);
         }, (object) => {
             console.log("Error accessing data.");
+        });
+    }
+
+    readCustomers(callback) {
+        const dataSource = new DataSource({
+            jsdo: new progress.data.JSDO({ name: "Customer" })
+        });
+
+        return dataSource.read({
+            filter: "CustNum < 11"
+        }).subscribe((data) => {
+            callback(data);
+        }, () => {
+            console.log("Error reading records.");
         });
     }
 }
