@@ -1,7 +1,7 @@
 # Stater Template FAQ
 ###
-* [How do I add authentication?](https://github.com/progress/JSDO/wiki/Starter-Template-FAQ#how-do-I-add-authentication?)
-* [Test](https://github.com/progress/JSDO/wiki/Starter-Template-FAQ#test)
+* [How do I add authentication?](https://github.com/progress/JSDO/wiki/Starter-Template-FAQ#how-do-i-add-authentication?)
+* [How do I use filtering and sorting?](https://github.com/progress/JSDO/wiki/Starter-Template-FAQ#how-do-i-use-filtering-and-sorting?)
 
 ## How do I add authentication? 
 
@@ -37,4 +37,28 @@ Form:
     static authenticationModel = "Form";
 ```
 
-# Test
+## How do I use filtering and sorting?  
+
+Filtering and sorting can be performed on the server-side using the JSON Filter Pattern (JFP). The filter and sort options use the same syntax as the filter and sort options in the Kendo UI DataSource.  
+
+If JFP support is not available in the Business Entity, only filter with ABL where string can be used.
+Alternatively, you can use functionality in NativeScript to do client-side filtering and sorting.
+
+```
+    // static filter = "";
+    // static sort = "";
+
+    // static filter = {};
+    // static sort = "";
+
+    // static filter = "CustNum <= 11";
+    // static sort = "";
+
+    static filter = { field: "CustNum", operator: "lte", value: 11 };
+    static sort = { field: "Name", dir: "asc" };
+
+    // Filter expression used by the SearchBar field
+    // $SEARCH token is replaced by the value entered in the field
+    // static searchFilter = "CustNum <= 11 AND Name MATCHES '*$SEARCH*'";
+    // static searchFilter = { field: "Name", operator: "contains", value: "$SEARCH" };
+```
