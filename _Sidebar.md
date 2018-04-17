@@ -1,5 +1,5 @@
 #### [Home](https://github.com/progress/JSDO/wiki)
-#### Preview Release
+#### [Preview Release](https://github.com/progress/JSDO/wiki/Preview-Release)
 #### [Release Notes](https://github.com/progress/JSDO/wiki/Release-Notes)
 #### Getting Started
 #### Documentation
