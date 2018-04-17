@@ -1,5 +1,5 @@
 #### Preview Release
-#### Release Notes
+#### [Release Notes](https://github.com/progress/JSDO/wiki/Release-Notes)
 #### Getting Started
 #### Documentation
 * DataSource API
