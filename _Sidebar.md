@@ -1,7 +1,7 @@
 #### [Home](https://github.com/progress/JSDO/wiki)
 #### [Preview Release](https://github.com/progress/JSDO/wiki/Preview-Release)
 #### [Release Notes](https://github.com/progress/JSDO/wiki/Release-Notes)
-#### Getting Started
+#### [Getting Started](https://github.com/progress/JSDO/wiki/Getting-Started-(NativeScript))
 #### Documentation
 * DataSource API
 * Starter Template Tutorial
