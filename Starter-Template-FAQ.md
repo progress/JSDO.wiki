@@ -1,4 +1,4 @@
-# Stater Template FAQ
+## Starter Template FAQ
 ###
 * [How do I add authentication?](https://github.com/progress/JSDO/wiki/Starter-Template-FAQ#how-do-i-add-authentication)
 * [How do I use filtering and sorting?](https://github.com/progress/JSDO/wiki/Starter-Template-FAQ#how-do-i-use-filtering-and-sorting)
