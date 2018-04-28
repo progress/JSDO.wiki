@@ -4,6 +4,7 @@ The following items are being considered for a future release:
 * OAuth Support
 * Update JSDO memory when performing invoke operations
 * Access to a Progress Data Service described using an OpenAPI spec file
+* Pluggable Authentication Providers
 
 ### DISCLAIMER
 
