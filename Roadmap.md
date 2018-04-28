@@ -5,6 +5,7 @@ The following items are being considered for a future release:
 * Update JSDO memory when performing invoke operations
 * Access to a Progress Data Service described using an OpenAPI spec file
 * Pluggable Authentication Providers
+* npm package for the JSDO and DataSource components
 
 ### DISCLAIMER
 
