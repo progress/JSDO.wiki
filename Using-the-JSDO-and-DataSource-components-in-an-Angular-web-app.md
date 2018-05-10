@@ -64,6 +64,9 @@ li:focus {
 
 ### Code for app.component.ts
 ~~~
+import { Component } from '@angular/core';
+import { FormsModule } from '@angular/forms';
+
 import { progress } from '@progress/jsdo-core';
 import {
     DataResult,
@@ -73,10 +76,32 @@ import {
 const serviceURI = 'https://oemobiledemo.progress.com/OEMobileDemoServices';
 const catalogURI = 'https://oemobiledemo.progress.com/OEMobileDemoServices/static/SportsService.json';
 
-export class CustomerService {
-    private dataSource: DataSource;
+const CUSTOMER_TEMPLATE = {
+    CustNum: '',
+    Name: '(new customer)',
+    State: 'HI',
+    Balance: 0
+};
 
-    createSession(callback) {
+@Component({
+    selector: 'app-root',
+    templateUrl: './app.component.html',
+    styleUrls: ['./app.component.css']
+})
+export class AppComponent {
+    title = 'Customers in Hawaii';
+    appMessage = '';
+    items;
+    selectedItem;
+    customer = CUSTOMER_TEMPLATE;
+
+    private dataSource;
+
+    constructor() {
+        this.createSession();
+    }
+
+    createSession() {
         progress.data.getSession({
             serviceURI,
             catalogURI,
@@ -87,13 +112,23 @@ export class CustomerService {
                     name: 'Customer'
                 })
             });
-            this.readCustomers(callback);
+            this.readCustomers();
         }, () => {
             console.log('Error while creating session.');
         });
     }
 
-    readCustomers(callback) {
+    isSelected(idx) {
+        return this.selectedItem === idx;
+    }
+
+    selectItem(idx) {
+        this.selectedItem = idx < this.items.length ? idx : 0;
+        this.customer = this.items[this.selectedItem];
+    }
+
+    readCustomers() {
+        this.appMessage = '';
         this.dataSource.read({
             filter: {
                 field: 'State',
@@ -101,11 +136,49 @@ export class CustomerService {
                 value: 'HI'
             }
         }).subscribe((myData: DataResult) => {
-            callback(myData.data);
+            this.items = myData.data;
+            this.selectItem(this.selectedItem);
+        });
+    }
+
+    newItem() {
+        this.appMessage = '';
+        this.customer = CUSTOMER_TEMPLATE;
+        this.items.unshift(this.customer);
+    }
+
+    saveItem() {
+        this.appMessage = '';
+
+        if (this.customer['_id']) {
+            // Update record using the specified _id
+            this.dataSource.update(this.customer);
+        } else {
+            // Create a new record if _id is not specified
+            this.dataSource.create(this.customer);
+        }
+        this.dataSource.saveChanges().subscribe((myData) => {
+            console.log('DEBUG: myData: ');
+            console.log(myData);
+            this.readCustomers();
+        }, (error: Error) => {
+            this.appMessage = 'Error: ' + error.message;
+        });
+    }
+
+    deleteItem() {
+        this.appMessage = '';
+
+        this.dataSource.remove(this.customer);
+        this.dataSource.saveChanges().subscribe((myData) => {
+            console.log('DEBUG: myData: ');
+            console.log(myData);
+            this.readCustomers();
+        }, (error: Error) => {
+            this.appMessage = 'Error: ' + error.message;
         });
     }
 }
-
 ~~~
 
 
