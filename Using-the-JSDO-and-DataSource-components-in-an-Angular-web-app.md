@@ -1,4 +1,5 @@
-**Version:** JSDO 5.0
+**Angular Version:** 5.2.0
+**JSDO Version:** 5.0.0
 
 ### Setup
 * npm -g install @angular/cli@1.6.5
