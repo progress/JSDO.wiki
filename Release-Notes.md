@@ -1,6 +1,6 @@
 ## Release Notes
 
-* [JSDO 5.0 (Preview Release)](https://github.com/progress/JSDO/wiki/Preview-Release-Notes)
+* [JSDO 5.0](https://github.com/progress/JSDO/releases/tag/5.0.0)
 * [JSDO 4.4.1](https://github.com/progress/JSDO/releases/tag/4.4.1)
 * [JSDO 4.4](https://github.com/progress/JSDO/releases/tag/4.4)
 * [JSDO 4.3.1](https://github.com/progress/JSDO/releases/tag/4.3.1)
