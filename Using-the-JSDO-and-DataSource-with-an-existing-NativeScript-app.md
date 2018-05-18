@@ -29,8 +29,8 @@ export class HomeComponent implements OnInit {
 
     constructor() {
         this.createSession(() => {
-            this.readCustomers((data) => {
-                this.items = data;
+            this.readCustomers((myData) => {
+                this.items = myData.data;
             });
         });
     }
