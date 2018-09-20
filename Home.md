@@ -12,7 +12,7 @@ Release 5.0 for the JSDO is currently available in preview mode. Use "@next" wit
 
 
 Use the following command to create an app that uses the new DataSource component:
-* `tns create <project-name> --template tns-template-master-detail-progress-ng@next` 
+* `tns create <project-name> --template tns-template-master-detail-progress-ng` 
 
 Note: The above command automatically installs the packages for the JSDO and the DataSource.
 
