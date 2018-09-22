@@ -24,7 +24,7 @@ Note: The above command automatically installs the packages for the JSDO and the
 
 ### Install npm packages directly
 
-The preview release includes the following npm packages:
+The JSDO 5.0 release includes the following npm packages:
 * **@progress/jsdo-core**: Install jsdo-core to use the JSDO component in your programs.  
     * `npm install @progress/jsdo-core`
 * **@progress/jsdo-angular**: Install jsdo-angular to use the JSDO and the DataSource components in an Angular app.
