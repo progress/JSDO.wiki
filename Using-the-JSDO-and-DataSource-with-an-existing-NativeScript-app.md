@@ -6,7 +6,7 @@ The following steps assume that you have an existing NativeScript app.
 * From the project folder, install the npm package @progress/jsdo-nativescript:  
 `npm install @progress/jsdo-nativescript`
 
-* JSDO 5.0 release uses rxjs 5.x. To work with the Angular 6 and rxjs 6.x, you would need to add rxjs-compat to your environment:
+* JSDO 5.0 uses rxjs 5.x. To work with the Angular 6 and rxjs 6.x, you would need to add rxjs-compat to your environment:
 `npm install rxjs-compat`
 
 * Build app and launch the emulator:  
