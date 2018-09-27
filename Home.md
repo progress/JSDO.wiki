@@ -10,6 +10,9 @@ See Preview Release section below for additional information.
 To access a preview release use "@next" with npm packages:
     * `npm install @progress/jsdo-node@next`
 
+See the following article for example using the JSDO 6.0 (Tech Preview) with Angular 6:
+* [Using the JSDO and DataSource components in an Angular web app (Angular-6.x)](https://github.com/progress/JSDO/wiki/Using-the-JSDO-and-DataSource-components-in-an-Angular-web-app-(Angular-6.x))
+
 See article [Using the JSDO and DataSource components in a Node.js app](https://github.com/progress/JSDO/wiki/Using-the-JSDO-and-DataSource-components-in-a-Node.js-app) for info on how to use the JSDO from Node.js.
 
 ## JSDO 5.0 with NativeScript Support
