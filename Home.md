@@ -2,7 +2,9 @@
 
 JSDO 5.0 is now available and provides support for NativeScript/OpenEdge integration.
 
+A preview release for @progress/jsdo-angular is now available.
 A preview release for @progress/jsdo-node is now available.
+
 See Preview Release section below for additional information.
 
 ## Preview Release
