@@ -1,10 +1,14 @@
 #### [Home](https://github.com/progress/JSDO/wiki)
+
 #### What's New
 * [Roadmap](https://github.com/progress/JSDO/wiki/Roadmap)
 * [Release Notes](https://github.com/progress/JSDO/wiki/Release-Notes)
+
 ### Preview Release  
 * [Info](https://github.com/progress/JSDO/wiki/Preview-Release)
 * [Starter Template FAQ](https://github.com/progress/JSDO/wiki/Starter-Template-FAQ)
+* [Using the JSDO and DataSource components in an Angular web app (Angular-6.x)](https://github.com/progress/JSDO/wiki/Using-the-JSDO-and-DataSource-components-in-an-Angular-web-app-(Angular-6.x))
+
 #### Getting Started
 * [Getting Started](https://github.com/progress/JSDO/wiki/Getting-Started-(NativeScript))
 #### Documentation
