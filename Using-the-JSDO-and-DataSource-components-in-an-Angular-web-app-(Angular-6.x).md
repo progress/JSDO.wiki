@@ -1,11 +1,11 @@
 **Angular Version:** 6.1.0  
-**JSDO Version:** 6.0.0 (Tech Preview - next npm package)
+**JSDO Version:** 6.0.0
 
 ### Setup
 * npm -g install @angular/cli@6.1.0
 * ng new jsdo-angular
 * cd jsdo-angular
-* npm install @progress/jsdo-angular@next
+* npm install @progress/jsdo-angular
 * ng serve
 
 See https://cli.angular.io for info on Angular CLI.
