@@ -1,5 +1,6 @@
 # Welcome to the JSDO wiki
 
+JSDO 6.0 is now available and provides support for Angular 6 web applications.
 JSDO 5.0 is now available and provides support for NativeScript/OpenEdge integration.
 
 A preview release for @progress/jsdo-angular is now available.
@@ -12,7 +13,7 @@ See Preview Release section below for additional information.
 To access a preview release use "@next" with npm packages:
     * `npm install @progress/jsdo-node@next`
 
-See the following article for example using the JSDO 6.0 (Tech Preview) with Angular 6:
+See the following article for example using the JSDO 6.0 with Angular 6:
 * [Using the JSDO and DataSource components in an Angular web app (Angular-6.x)](https://github.com/progress/JSDO/wiki/Using-the-JSDO-and-DataSource-components-in-an-Angular-web-app-(Angular-6.x))
 
 See article [Using the JSDO and DataSource components in a Node.js app](https://github.com/progress/JSDO/wiki/Using-the-JSDO-and-DataSource-components-in-a-Node.js-app) for info on how to use the JSDO from Node.js.
