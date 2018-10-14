@@ -13,6 +13,7 @@
 #### Documentation
 * [DataSource API](https://github.com/progress/JSDO/wiki/DataSource-API)
 * [Starter Template Tutorial](https://wbt.progress.com/progress/nd/courses/Accessing-PDO-using-NativeScriptApp/)
+* [Using the JSDO component with plain HTML and JavaScript](https://github.com/progress/JSDO/wiki/Using-the-JSDO-component-with-plain-HTML-and-JavaScript)
 * [Using the JSDO and DataSource components with an existing NativeScript app](https://github.com/progress/JSDO/wiki/Using-the-JSDO-and-DataSource-with-an-existing-NativeScript-app)
 * [Using the JSDO and DataSource components in an Angular web app (Angular-5.x)](https://github.com/progress/JSDO/wiki/Using-the-JSDO-and-DataSource-components-in-an-Angular-web-app)
 * [Using the JSDO and DataSource components in an Angular web app (Angular-6.x)](https://github.com/progress/JSDO/wiki/Using-the-JSDO-and-DataSource-components-in-an-Angular-web-app-(Angular-6.x))
