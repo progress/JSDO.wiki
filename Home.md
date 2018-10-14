@@ -1,6 +1,7 @@
 # Welcome to the JSDO wiki
 
 JSDO 6.0 is now available and provides support for Angular 6 web applications.
+
 JSDO 5.0 is now available and provides support for NativeScript/OpenEdge integration.
 
 A preview release for @progress/jsdo-angular is now available.
