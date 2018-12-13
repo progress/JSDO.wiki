@@ -1,6 +1,7 @@
 ### Setup
 * npm -g install mocha chai
 * git clone https://github.com/progress/JSDO.git
+* cd JSDO
 * git checkout develop
 * npm install
 * npm run build:jsdo
