@@ -21,6 +21,7 @@
 
 #### Development
 * [Running Mocha Chai Tests for the JSDO](https://github.com/progress/JSDO/wiki/Running-Mocha-Chai-Tests-for-the-JSDO)
+* [How to build npm packages for the JSDO from develop branch](https://github.com/progress/JSDO/wiki/How-to-build-npm-packages-for-the-JSDO-from-develop-branch)
 <!--
 #### Examples
 * Using the JSDO with Angular
